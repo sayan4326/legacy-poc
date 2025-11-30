@@ -1,0 +1,50 @@
+# -------------------------
+# Eclipse workspace metadata (exclude completely)
+# -------------------------
+jboss-eap-8.0/
+.metadata/
+RemoteSystemsTempFiles/
+*.launch
+.settings/
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*.jar
+*.war
+# -------------------------
+# Java / Spring MVC Project
+# -------------------------
+
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package files (don't commit build artifacts)
+
+
+# -------------------------
+# Maven / Gradle outputs
+# -------------------------
+target/
+build/
+out/
+
+# -------------------------
+# OS-specific junk
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# Dependency folder (keep jars only if needed)
+# -------------------------
