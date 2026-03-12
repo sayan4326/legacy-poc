@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html">
+
+<h:head>
+    <title>Search Home</title>
+</h:head>
+
+<h:body>
+
+    <h2>Search Page</h2>
+
+    <h:form>
+        <h:outputLabel value="Keyword:" for="kw"/>
+        <br/>
+
+        <h:inputText id="kw"
+                     value="#{searchBean.keyword}"
+                     required="true"/>
+
+        <br/><br/>
+
+        <!-- Navigate to search.xhtml -->
+        <h:commandButton value="Search"
+                         action="#{searchBean.searchAndGo}"/>
+    </h:form>
+
+</h:body>
+</html>

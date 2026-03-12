@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml"
+      xmlns:h="jakarta.faces.html"
+      xmlns:ui="jakarta.faces.facelets">
+
+<h:head>
+    <title>Search Results</title>
+</h:head>
+
+<h:body>
+
+    <h2>Results for "#{searchBean.keyword}"</h2>
+
+    <h:panelGroup rendered="#{empty searchBean.results}">
+        <p>No results found.</p>
+    </h:panelGroup>
+
+    <h:panelGroup rendered="#{not empty searchBean.results}">
+        <ul>
+            <ui:repeat value="#{searchBean.results}" var="r">
+                <li>#{r}</li>
+            </ui:repeat>
+        </ul>
+    </h:panelGroup>
+
+    <br/>
+
+    <!-- Back link -->
+    <h:link value="Back to Search" outcome="index"/>
+
+</h:body>
+</html>

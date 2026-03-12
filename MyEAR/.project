@@ -3,7 +3,7 @@
 	<name>MyEAR</name>
 	<comment></comment>
 	<projects>
-		<project>MyRestWebServices</project>
+		<project>CommonWeb</project>
 	</projects>
 	<buildSpec>
 		<buildCommand>

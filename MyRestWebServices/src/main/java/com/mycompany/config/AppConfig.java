@@ -13,9 +13,11 @@ public class AppConfig implements WebMvcConfigurer {
 
 	@Override
 	public void addResourceHandlers(ResourceHandlerRegistry registry) {
-		
-		registry.addResourceHandler("/swagger-ui/**")
-				.addResourceLocations("classpath:/META-INF/resources/webjars/swagger-ui/5.30.1/");
+	    registry.addResourceHandler("/swagger-ui/**")
+	        .addResourceLocations("classpath:/META-INF/resources/webjars/swagger-ui/5.30.1/")
+	        .setCachePeriod(0)
+	        .resourceChain(true)
+	        .addResolver(new org.springframework.web.servlet.resource.PathResourceResolver());
 	}
 
 }
